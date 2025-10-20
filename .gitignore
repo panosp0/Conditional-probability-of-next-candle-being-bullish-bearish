@@ -1,0 +1,26 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node/JS
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# Env / secrets
+.env
+*.env
+.env.*
+.cond_prob_env
